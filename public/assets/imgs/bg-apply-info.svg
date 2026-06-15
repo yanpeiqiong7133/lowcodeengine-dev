@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="325px" height="75px" viewBox="0 0 325 75" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>5-开通工银信使</title>
+    <defs>
+        <linearGradient x1="80.0480769%" y1="0%" x2="2.2077283%" y2="0%" id="linearGradient-1">
+            <stop stop-color="#F6F8FD" offset="0%"></stop>
+            <stop stop-color="#E6F0FC" offset="100%"></stop>
+        </linearGradient>
+        <rect id="path-2" x="0" y="0" width="324.998646" height="75" rx="8"></rect>
+        <filter x="-4.6%" y="-20.0%" width="109.2%" height="140.0%" filterUnits="objectBoundingBox" id="filter-4">
+            <feOffset dx="0" dy="0" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="5" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0.482352941   0 0 0 0 0.505882353   0 0 0 0 0.615686275  0 0 0 0.0284637238 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+        <linearGradient x1="0.747910445%" y1="99.2520896%" x2="97.2603605%" y2="2.73963948%" id="linearGradient-5">
+            <stop stop-color="#5484FF" offset="0%"></stop>
+            <stop stop-color="#99BAFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100%" y1="100%" x2="0%" y2="0%" id="linearGradient-6">
+            <stop stop-color="#3F72FF" offset="0%"></stop>
+            <stop stop-color="#C3D7FF" offset="100%"></stop>
+        </linearGradient>
+        <path d="M32.55,0 C14.6475,0 0,14.6475 0,32.55 C0,50.4525 14.6475,65.1 32.55,65.1 C50.4525,65.1 65.1,50.4525 65.1,32.55 C65.1,14.6475 50.4525,0 32.55,0 Z" id="path-7"></path>
+        <filter x="-2.3%" y="-2.3%" width="103.1%" height="103.1%" filterUnits="objectBoundingBox" id="filter-8">
+            <feOffset dx="-1" dy="-1" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feComposite in="shadowOffsetOuter1" in2="SourceAlpha" operator="out" result="shadowOffsetOuter1"></feComposite>
+            <feColorMatrix values="0 0 0 0 1   0 0 0 0 1   0 0 0 0 1  0 0 0 1 0" type="matrix" in="shadowOffsetOuter1"></feColorMatrix>
+        </filter>
+        <filter x="-18.1%" y="-23.6%" width="134.1%" height="143.0%" filterUnits="objectBoundingBox" id="filter-9">
+            <feOffset dx="1" dy="1" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="0.5" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0.266666667   0 0 0 0 0.266666667   0 0 0 0 0.266666667  0 0 0 0.1 0" type="matrix" in="shadowBlurOuter1" result="shadowMatrixOuter1"></feColorMatrix>
+            <feMerge>
+                <feMergeNode in="shadowMatrixOuter1"></feMergeNode>
+                <feMergeNode in="SourceGraphic"></feMergeNode>
+            </feMerge>
+        </filter>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="切图" transform="translate(-494.000000, -298.000000)">
+            <g id="开通工银信使" transform="translate(494.000000, 298.000000)">
+                <mask id="mask-3" fill="white">
+                    <use xlink:href="#path-2"></use>
+                </mask>
+                <g id="蒙版">
+                    <use fill="black" fill-opacity="1" filter="url(#filter-4)" xlink:href="#path-2"></use>
+                    <use fill="url(#linearGradient-1)" fill-rule="evenodd" xlink:href="#path-2"></use>
+                </g>
+                <g id="icon" mask="url(#mask-3)">
+                    <g transform="translate(-7.000000, 2.000000)">
+                        <rect id="矩形" fill="none" x="7.3" y="0" width="84" height="73.5"></rect>
+                        <path d="M48.2602701,61.8 C49.7868625,58.56 50.505259,55.05 50.505259,51.45 C50.505259,37.59 39.1905151,26.25 25.3613837,26.25 C11.5322523,26.25 0.217508397,37.59 0.217508397,51.45 C0.217508397,65.31 11.5322523,76.65 25.3613837,76.65 C30.5697579,76.65 35.5087333,75.12 39.7293124,72.15 L48.6194683,76.47 C48.7990674,76.56 48.9786666,76.65 49.2480652,76.65 C49.5174638,76.65 49.7868625,76.56 50.0562612,76.38 C50.5052589,76.11 50.6848581,75.57 50.5950585,75.12 L48.2602701,61.8 Z M14.3171313,46.7539469 C12.5604005,46.7539469 11.1671313,45.5928892 11.1671313,44.1289469 C11.1671313,42.6650046 12.5604005,41.5039469 14.3171313,41.5039469 L35.8682595,41.5039469 C37.6249903,41.5039469 39.0182595,42.6650046 39.0182595,44.1289469 C39.0182595,45.5928892 37.6249903,46.7539469 35.8682595,46.7539469 L14.3171313,46.7539469 Z M14.3171313,58.3039469 C12.5604005,58.3039469 11.1671313,57.1428892 11.1671313,55.6789469 C11.1671313,54.2150046 12.5604005,53.0539469 14.3171313,53.0539469 L35.8682595,53.0539469 C37.6249903,53.0539469 39.0182595,54.2150046 39.0182595,55.6789469 C39.0182595,57.1428892 37.6249903,58.3039469 35.8682595,58.3039469 L14.3171313,58.3039469 Z" id="形状" fill="url(#linearGradient-5)" fill-rule="evenodd"></path>
+                        <g id="编组-4" stroke-width="1" fill="none" fill-rule="evenodd" transform="translate(21.167508, 12.600000)">
+                            <g id="路径">
+                                <use fill="black" fill-opacity="1" filter="url(#filter-8)" xlink:href="#path-7"></use>
+                                <use fill-opacity="0.26" fill="url(#linearGradient-6)" fill-rule="evenodd" xlink:href="#path-7"></use>
+                            </g>
+                            <g id="编组-6" filter="url(#filter-9)" transform="translate(17.850000, 19.950000)" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.835">
+                                <rect id="矩形" x="0" y="0" width="29.4" height="22.05" rx="2.94675867"></rect>
+                                <path d="M1.05,3.15 L11.7124296,11.3473699 C13.4781525,12.7048732 15.9363292,12.7042212 17.7013317,11.3457815 L28.35,3.15 L28.35,3.15" id="路径-4"></path>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

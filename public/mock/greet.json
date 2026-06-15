@@ -1,0 +1,17 @@
+{
+  "titleRemote": "您好，我是卡片标题-远程返回",
+  "titleReadmeRemote": "您好，我是卡片副标题-远程返回",
+  "contentRemote": "我是卡片内容-远程返回",
+  "currencyBalanceList": [
+    {
+      "title": "第1条操作信息-远程",
+      "clickType": "2",
+      "params": "words=第1条操作信息&tranFlag=1"
+    },
+    {
+      "title": "第2条操作信息-远程",
+      "clickType": "2",
+      "params": "words=第2条操作信息&tranFlag=1"
+    }
+  ]
+}

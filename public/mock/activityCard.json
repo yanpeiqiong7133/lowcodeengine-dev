@@ -1,0 +1,31 @@
+{
+    "cardID": "ActivityCardCard",
+    "cardStyle": "",
+    "title": "标题:抽取工银i豆",
+    "operation": {
+      "titleValue": "查看全部",
+      "actionFun_click": "",
+      "actionType_click": "",
+      "inParams": ""
+    },
+    "text": "这里是正文。我从以下多个维度为您挑选了不同的优质基金产品，请选择您想要了解的方向：",
+    "desc": "这里是说明文字。最近收支明细等等说明文字支持很多行，最近收支明细等等说明文字支持很多行，最近收支明细等等说明文字支持很多行。",
+    "activityListData": [
+      {
+        "thumb": "./assets/imgs/icon-dou.png",
+        "title": "研选好基",
+        "subTitle": "副标题话术待业务补充",
+        "extra": {
+          "titleValue": "去签到"
+        }
+      },
+      {
+        "thumb": "./assets/imgs/icon-dou.png",
+        "title": "研选好基",
+        "subTitle": "副标题话术待业务补充",
+        "extra": {
+          "titleValue": "领奖励"
+        }
+      }
+    ]
+  }

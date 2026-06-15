@@ -1,0 +1,88 @@
+{
+  "packages": [
+    {
+      "package": "moment",
+      "version": "2.24.0",
+      "urls": ["http://localhost:5556/moment.min.js"],
+      "library": "moment"
+    },
+    {
+      "package": "iftide-mobilex-visual",
+      "version": "0.0.2",
+      "library": "BizComps",
+      "urls": [
+        "http://localhost:8089/iftide-mobilex-visual@0.0.1-beta2/build/lowcode/render/default/view.js",
+        "http://localhost:8089/iftide-mobilex-visual@0.0.1-beta2/build/lowcode/render/default/view.css"
+      ],
+      "editUrls": [
+        "http://localhost:8089/iftide-mobilex-visual@0.0.1-beta2/build/lowcode/view.js",
+        "http://localhost:8089/iftide-mobilex-visual@0.0.1-beta2/build/lowcode/view.css"
+      ],
+      "advancedUrls": {
+        "default": [
+          "http://localhost:8089/iftide-mobilex-visual@0.0.1-beta2/build/lowcode/render/default/view.js",
+          "http://localhost:8089/iftide-mobilex-visual@0.0.1-beta2/build/lowcode/render/default/view.css"
+        ]
+      },
+      "advancedEditUrls": {}
+    },
+    
+    {
+      "package": "lodash",
+      "library": "_",
+      "urls": ["http://localhost:5556/lodash.min.js"]
+    },
+    {
+      "title": "fusion组件库",
+      "package": "@alifd/next",
+      "version": "1.26.4",
+      "urls": [
+        "http://localhost:5556/next.min.css",
+        "http://localhost:5556/next-with-locales.min.js"
+      ],
+      "library": "Next"
+    },
+    {
+      "title": "NextTable",
+      "package": "NextTable",
+      "version": "1.0.1",
+      "urls": ["http://localhost:5556/next-table.js", "http://localhost:5556/next-table.css"],
+      "library": "NextTable"
+    },
+    {
+      "package": "@alilc/lowcode-materials",
+      "version": "1.0.7",
+      "library": "AlilcLowcodeMaterials",
+      "urls": [
+        "http://localhost:5556/lowcode-materials/AlilcLowcodeMaterials.js",
+        "http://localhost:5556/lowcode-materials/AlilcLowcodeMaterials.css"
+      ],
+      "editUrls": [
+        "http://localhost:5556/lowcode-materials/view.js",
+        "http://localhost:5556/lowcode-materials/view.css"
+      ]
+    }
+  ],
+  "components": [
+    {
+      "exportName": "IftideMobilexVisualMeta",
+      "npm": {
+        "package": "iftide-mobilex-visual",
+        "version": "0.0.2"
+      },
+      "url": "http://localhost:8089/iftide-mobilex-visual@0.0.1-beta2/build/lowcode/meta.js",
+      "urls": {
+        "default": "http://localhost:8089/iftide-mobilex-visual@0.0.1-beta2/build/lowcode/meta.js"
+      },
+      "advancedUrls": {
+        "default": ["http://localhost:8089/iftide-mobilex-visual@0.0.1-beta2/build/lowcode/meta.js"]
+      }
+    }
+  ],
+  "sort": {
+    "groupList": ["自定义组件"],
+    "categoryList": []
+  },
+  "groupList": ["自定义组件"],
+  "ignoreComponents": {}
+}

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="325px" height="75px" viewBox="0 0 325 75" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>2-办一张特色借记卡</title>
+    <defs>
+        <linearGradient x1="80.0480769%" y1="0%" x2="1.4628343%" y2="0%" id="linearGradient-1">
+            <stop stop-color="#F6F8FD" offset="0%"></stop>
+            <stop stop-color="#E5F9FA" offset="100%"></stop>
+        </linearGradient>
+        <rect id="path-2" x="0" y="0" width="325" height="75" rx="8"></rect>
+        <filter x="-4.6%" y="-20.0%" width="109.2%" height="140.0%" filterUnits="objectBoundingBox" id="filter-4">
+            <feOffset dx="0" dy="0" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="5" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0.482352941   0 0 0 0 0.505882353   0 0 0 0 0.615686275  0 0 0 0.0284637238 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+        <linearGradient x1="1.02926923%" y1="78.5837913%" x2="98.3647064%" y2="21.7699399%" id="linearGradient-5">
+            <stop stop-color="#3EB6D5" offset="0%"></stop>
+            <stop stop-color="#64D3FA" offset="100%"></stop>
+        </linearGradient>
+        <path d="M53.15814,45.3750495 L53.15814,66.750132 C53.15814,70.2916716 50.2871549,73.1626567 46.7456153,73.1626567 L6.41252474,73.1626567 C2.87098512,73.1626567 1.07903302e-13,70.2916716 1.0658141e-13,66.750132 L1.0658141e-13,45.3750495 L53.15814,45.3750495 Z M1.0658141e-13,38.9625247 C1.07035875e-13,35.4209851 2.87098512,32.55 6.41252474,32.55 L46.7456153,32.55 C50.2871549,32.55 53.15814,35.4209851 53.15814,38.9625247 L53.15814,40.0312789 L1.0658141e-13,40.0312789 L1.0658141e-13,38.9625247 Z" id="path-6"></path>
+        <linearGradient x1="99.5492788%" y1="99.5492788%" x2="8.60764785%" y2="25.4818712%" id="linearGradient-8">
+            <stop stop-color="#3CBFFD" offset="0%"></stop>
+            <stop stop-color="#D6FAFE" offset="100%"></stop>
+        </linearGradient>
+        <path d="M54.2047026,45.5108646 C55.0062882,49.4792513 55.7135697,53.0708923 56.326547,56.2857879 C56.6094595,57.6420719 56.8687961,58.998356 57.1045566,60.35464 C57.3403171,61.710924 57.5642895,62.9416262 57.7764739,64.0467465 C57.9886584,65.1518669 58.1654787,66.0937308 58.306935,66.8723383 C58.4483913,67.6509458 58.5426955,68.140715 58.5898476,68.341646 C58.7313038,69.3463008 58.5191194,70.0118846 57.9532943,70.3383975 C57.3874691,70.6649103 56.7509158,70.8281667 56.0436343,70.8281667 C55.8078738,70.8281667 55.4660211,70.7402594 55.0180762,70.5644448 C54.5701313,70.3886302 54.2282786,70.2504902 53.9925181,70.1500247 L35.5324725,58.6969595 C32.1846737,60.8067346 29.1433635,62.6904625 26.4085419,64.348143 C25.2297395,65.0514013 24.0627251,65.7546597 22.9074988,66.4579182 C21.7522724,67.1611766 20.7031383,67.8142022 19.7600964,68.4169951 C18.8170544,69.0197879 18.0036808,69.5221154 17.3199754,69.9239773 C16.63627,70.3258393 16.176537,70.577003 15.9407766,70.6774684 C15.4692556,70.9286322 14.9859466,71.0165395 14.4908496,70.9411903 C13.9957526,70.8658412 13.5478076,70.6774684 13.1470149,70.376072 C12.7462221,70.0746756 12.4515215,69.7104882 12.2629131,69.2835098 C12.0743046,68.8565315 12.0271525,68.416995 12.1214567,67.9649003 C12.1686088,67.7639694 12.2864891,67.2742001 12.4750975,66.4955926 C12.6637059,65.7169851 12.8758903,64.7876794 13.1116508,63.7076754 C13.3474113,62.6276715 13.6185358,61.4346438 13.9250245,60.1285925 C14.2315131,58.8225413 14.5497898,57.4913736 14.8798544,56.1350895 C15.5871359,53.0206595 16.3887215,49.5043675 17.2846113,45.5862136 C14.5026376,43.0243438 12.0035765,40.738754 9.78742802,38.7294443 C8.84438612,37.8754877 7.91313221,37.0340893 6.9936663,36.205249 C6.07420039,35.3764087 5.24903871,34.6229176 4.51818127,33.9447756 C3.78732382,33.2666336 3.1861346,32.7140734 2.7146136,32.2870951 C2.2430926,31.8601168 1.98375606,31.6215112 1.93660398,31.5712785 C1.37077882,31.0187183 0.887469825,30.4033672 0.486676995,29.7252252 C0.0858841645,29.0470832 -0.0673601461,28.356383 0.0269440628,27.6531246 C0.121248272,26.9498662 0.380584812,26.397306 0.804953683,25.9954441 C1.22932255,25.5935822 1.70084351,25.3424185 2.21951654,25.241953 L24.074513,23.1321778 L32.2082496,2.93861546 C32.4911622,2.13489159 32.891955,1.44419138 33.4106281,0.866514828 C33.9293011,0.288838276 34.6365826,0 35.5324724,0 C36.0039934,0 36.4165742,0.113023659 36.770215,0.339070978 C37.1238557,0.565118296 37.4185563,0.828840184 37.6543168,1.13023664 C37.8900772,1.4316331 38.0904736,1.73302956 38.255506,2.03442601 C38.4205384,2.33582247 38.5502067,2.58698618 38.6445108,2.78791713 L46.566063,22.9814795 L68.4210595,25.1666037 C69.3641014,25.4177675 70.0242308,25.7191639 70.4014475,26.0707931 C70.7786643,26.4224223 70.9672727,26.9749825 70.9672727,27.7284736 C70.9672727,28.431732 70.7668763,29.0470831 70.3660835,29.5745269 C69.9652907,30.1019707 69.4584056,30.7424382 68.8454284,31.4959293 L54.2047026,45.5108646 Z" id="path-9"></path>
+        <filter x="-2.1%" y="-2.1%" width="102.8%" height="102.8%" filterUnits="objectBoundingBox" id="filter-10">
+            <feOffset dx="-1" dy="-1" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feComposite in="shadowOffsetOuter1" in2="SourceAlpha" operator="out" result="shadowOffsetOuter1"></feComposite>
+            <feColorMatrix values="0 0 0 0 1   0 0 0 0 1   0 0 0 0 1  0 0 0 1 0" type="matrix" in="shadowOffsetOuter1"></feColorMatrix>
+        </filter>
+        <filter x="-21.4%" y="-24.3%" width="141.8%" height="145.3%" filterUnits="objectBoundingBox" id="filter-11">
+            <feOffset dx="1" dy="1" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="0.5" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0.266666667   0 0 0 0 0.266666667   0 0 0 0 0.266666667  0 0 0 0.1 0" type="matrix" in="shadowBlurOuter1" result="shadowMatrixOuter1"></feColorMatrix>
+            <feMerge>
+                <feMergeNode in="shadowMatrixOuter1"></feMergeNode>
+                <feMergeNode in="SourceGraphic"></feMergeNode>
+            </feMerge>
+        </filter>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="切图" transform="translate(-494.000000, -43.000000)">
+            <g id="办一张特色借记卡" transform="translate(494.000000, 43.000000)">
+                <mask id="mask-3" fill="white">
+                    <use xlink:href="#path-2"></use>
+                </mask>
+                <g id="蒙版">
+                    <use fill="black" fill-opacity="1" filter="url(#filter-4)" xlink:href="#path-2"></use>
+                    <use fill="url(#linearGradient-1)" fill-rule="evenodd" xlink:href="#path-2"></use>
+                </g>
+                <g id="icon-" mask="url(#mask-3)">
+                    <g transform="translate(0.000000, 2.000000)">
+                        <rect id="矩形" stroke="none" fill="none" x="0" y="0" width="84" height="73.5"></rect>
+                        <mask id="mask-7" fill="white">
+                            <use xlink:href="#path-6"></use>
+                        </mask>
+                        <use id="蒙版" stroke="none" fill="url(#linearGradient-5)" fill-rule="evenodd" xlink:href="#path-6"></use>
+                        <g id="编组-8" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" transform="translate(10.500000, 13.650000)">
+                            <g id="路径">
+                                <use fill="black" fill-opacity="1" filter="url(#filter-10)" xlink:href="#path-9"></use>
+                                <use fill-opacity="0.26" fill="url(#linearGradient-8)" fill-rule="evenodd" xlink:href="#path-9"></use>
+                            </g>
+                            <g id="编组-5" filter="url(#filter-11)" transform="translate(22.017692, 26.363077)" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.15">
+                                <polyline id="路径-10" points="12.9345809 22.2747461 12.9345809 9.54969437e-13 0 10.9125905"></polyline>
+                                <line x1="12.9345809" y1="9.42845801e-13" x2="25.7245004" y2="10.7788174" id="路径-11"></line>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

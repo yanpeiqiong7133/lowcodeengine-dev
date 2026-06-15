@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>AI卡片可视化工具</title>
+    <!-- <link rel="icon" href="//img.alicdn.com/imgextra/i2/O1CN01lNWGJi1xflgRfSgbk_!!6000000006471-55-tps-22-26.svg"> -->
+    <link href="./css/index.css" rel="stylesheet" />
+    <!-- 低代码引擎的页面主题样式，可以替换为 theme-lowcode-dark -->
+    <link href="./variables.css" rel="stylesheet" />
+    <link href="./next.var.min.css" rel="stylesheet" />
+    <!-- 低代码引擎的页面框架样式 -->
+    <link rel="stylesheet" href="./engine-core.css" />
+    <!-- 低代码引擎官方扩展的样式 -->
+    <link rel="stylesheet" href="./engine-ext.css" />
+
+    <!-- React，可替换为 production 包 -->
+    <script src="./react.production.min.js"></script>
+    <!-- React DOM，可替换为 production 包 -->
+    <script src="./react-dom.production.min.js"></script>
+    <!-- React 向下兼容，预防物料层的依赖 -->
+    <script src="./prop-types.js"></script>
+    <script src="./next.min.js"></script>
+    <!-- lodash，低代码编辑器的依赖 -->
+    <script src="./lodash.min.js"></script>
+    <!-- 日期处理包，Fusion Next 的依赖 -->
+    <script src="./moment.min.js"></script>
+    <!-- Fusion Next 的主包，低代码编辑器的依赖 -->
+    <script src="./next.min.js"></script>
+    <!-- 低代码引擎的主包 -->
+    <script crossorigin="anonymous" src="./engine-core.js"></script>
+    <!-- 低代码引擎官方扩展的主包 -->
+    <script crossorigin="anonymous" src="./engine-ext.js"></script>
+    <script>
+      // const DEFAULT_WORKER_JS = '11'
+      console.log(
+        '%c AliLowCodeEngineDemo %c v<%= version %> ',
+        'padding: 2px 1px; border-radius: 3px 0 0 3px; color: #fff; background: #b37feb; font-weight: bold;',
+        'padding: 2px 1px; border-radius: 0 3px 3px 0; color: #fff; background: #42c02e; font-weight: bold;',
+      );
+    </script>
+  </head>
+
+  <body>
+    <div id="lce-container"></div>
+    <script type="text/javascript" src="./js/index.js"></script>
+  </body>
+</html>

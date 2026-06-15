@@ -1,0 +1,20 @@
+{
+  "title": "我是工小智",
+  "subTitle": "子标题",
+  "footTitle": "工小智底部",
+  "footSubTitle": "联系我们",
+  "bodyButtonText": "确定提交",
+  "checkBoxTitle1": "我要查询余额",
+  "checkBoxTitle2": "我要还信用卡",
+  "checkBoxValue1": "CXYE",
+  "checkBoxValue2": "HXYK",
+  "checkBox1": true,
+  "checkBox2": false,
+  "cardImgObject": {
+    "id": "AITaskDone"
+  },
+  "radioList": [
+    { "label": "单选项1-new", "value": 3, "checked": true, "disable": false },
+    { "label": "单选项2-new", "value": 4, "checked": false, "disable": true }
+  ]
+}

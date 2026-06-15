@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="45" height="30" viewBox="0 0 45 30" fill="none">
+<g filter="url(#filter_C80DCC3F-C287-485B-B364-3795167ABBD8)">
+<rect  x="0" y="0" width="45" height="30" rx="15"    fill="#FFFFFF" fill-opacity="0.5">
+</rect>
+<path fill-rule="evenodd"  fill="rgba(255, 255, 255, 1)"  d="M30 0L15 0C6.71573 0 0 6.71573 0 15C0 23.2843 6.71573 30 15 30L30 30C38.2843 30 45 23.2843 45 15C45 6.71573 38.2843 0 30 0ZM4.57018 4.57018Q8.89035 0.25 15 0.25L30 0.25C38.1462 0.25 44.75 6.8538 44.75 15C44.75 23.1462 38.1462 29.75 30 29.75L15 29.75C6.8538 29.75 0.25 23.1462 0.25 15Q0.25 8.89035 4.57018 4.57018Z">
+</path>
+</g>
+<path    stroke="rgba(46, 58, 253, 1)" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"  d="M31.5 6L24.5 13">
+</path>
+<path    stroke="rgba(46, 58, 253, 1)" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"  d="M27 6L31.5 6L31.5 10.5">
+</path>
+<path    stroke="rgba(46, 58, 253, 1)" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"  d="M13.5 24L20.5 17">
+</path>
+<path    stroke="rgba(46, 58, 253, 1)" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"  d="M18 24L13.5 24L13.5 19.5">
+</path>
+<defs>
+<filter id="filter_C80DCC3F-C287-485B-B364-3795167ABBD8" x="0" y="0" width="45" height="30" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="feFloodId_C80DCC3F-C287-485B-B364-3795167ABBD8"/>
+<feGaussianBlur in="feFloodId_C80DCC3F-C287-485B-B364-3795167ABBD8" stdDeviation_bg="1.5" type="BackgroundImage" />
+<feComposite in2="SourceAlpha" operator="in" result="background_Blur_C80DCC3F-C287-485B-B364-3795167ABBD8"/>
+<feBlend mode="normal" in="SourceGraphic" in2="background_Blur_C80DCC3F-C287-485B-B364-3795167ABBD8" result="shape_C80DCC3F-C287-485B-B364-3795167ABBD8"/>
+</filter>
+</defs>
+</svg>

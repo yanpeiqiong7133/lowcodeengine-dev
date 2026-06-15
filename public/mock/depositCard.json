@@ -1,0 +1,30 @@
+{
+  "cardBindId": "DepositCard",
+  "leftTopText1": "折合人民币存款总额(元)",
+  "leftBottomText1": "95,588.66",
+  "rightTopText1": "预计到期利息",
+  "rightBottomText1": "3,087.00",
+  "list": [
+    {
+      "id": "1",
+      "name1": "定期存款",
+      "term1": "1年整存整取",
+      "amt": 2819,
+      "endDate": "2026-04-24到期",
+      "rate": "年利率1.10%"
+    },
+    {
+      "id": "2",
+      "name1": "定期存款",
+      "term1": "3个月整存整取",
+      "amt": 1000.23,
+      "endDate": "2026-04-24到期",
+      "rate": "年利率1.10%"
+    }
+  ],
+  "showBottomOperation": "true",
+  "bottomOperation": "查看完整存款信息",
+  "showBottomOperationIcon": "true",
+  "viewAllLabel": "",
+  "bottomOperationIcon": ""
+}
